@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+:root {
+  --mili-black: #0f1115;
+  --mili-gray-dark: #1d2128;
+  --mili-gray: #5f6670;
+  --mili-gray-light: #d7dde4;
+  --mili-red: #d63b33;
+  --mili-red-light: #f1534c;
+  --mili-offwhite: #f7f7f4;
+  --background: var(--mili-offwhite);
+  --foreground: #0f1115;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-body);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+}
+
+section {
+  scroll-margin-top: 96px;
+}
+
+.slick-slide > div {
+  height: 100%;
+}
